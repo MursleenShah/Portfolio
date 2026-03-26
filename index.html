@@ -1,0 +1,480 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mursleen's Portfolio</title>
+    <link rel="icon" type="image/png"
+        href="https://media.licdn.com/dms/image/v2/D5616AQFN6KrGoweSQg/profile-displaybackgroundimage-shrink_350_1400/profile-displaybackgroundimage-shrink_350_1400/0/1715015037474?e=1775692800&v=beta&t=klueOnBeuzs7MhkaO_zpPN8eAMPvTaKLgPKR38-KqGw">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div class="background-animation"></div>
+    <div class="floating-elements" id="floatingElements"></div>
+    <nav id="mainNav">
+        <div class="container nav-container">
+            <a href="#" class="logo">Peerzada's Work</a>
+            <div class="nav-links">
+                <a href="#home">Home</a>
+                <a href="#education">Education</a>
+                <a href="#journey">Journey</a>
+                <a href="#skills">Skills</a>
+                <a href="#projects">Projects</a>
+                <a href="#certificate">Certificate</a>
+                <a href="#" onclick="openResumeModal(event)" class="cta-button"
+                    style="padding: 5px 15px; font-size: 0.9rem; margin-left: 10px; background: rgba(99, 102, 241, 0.1); border: 1px solid var(--accent); color: var(--accent);">Resume</a>
+            </div>
+            <button class="mobile-menu-toggle" id="mobileMenuToggle" aria-label="Toggle mobile menu">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+
+        <div class="mobile-nav" id="mobileNav">
+            <a href="#home" onclick="closeMobileMenu()">
+                <i class="fas fa-home"></i> Home
+            </a>
+            <a href="#education" onclick="closeMobileMenu()">
+                <i class="fas fa-graduation-cap"></i> Education
+            </a>
+            <a href="#journey" onclick="closeMobileMenu()">
+                <i class="fas fa-road"></i> Journey
+            </a>
+            <a href="#skills" onclick="closeMobileMenu()">
+                <i class="fas fa-code"></i> Skills
+            </a>
+            <a href="#projects" onclick="closeMobileMenu()">
+                <i class="fas fa-project-diagram"></i> Projects
+            </a>
+            <a href="#certificate" onclick="closeMobileMenu()">
+                <i class="fas fa-award"></i> Certificate
+            </a>
+            <a href="#" onclick="openResumeModal(event); closeMobileMenu()" style="color: var(--accent);">
+                <i class="fas fa-file-pdf"></i> View Resume
+            </a>
+        </div>
+
+        <div class="mobile-overlay" id="mobileOverlay" onclick="closeMobileMenu()"></div>
+    </nav>
+
+    <section id="home" class="hero">
+        <div class="container">
+            <div class="hero-content">
+                <div class="hero-text fade-in">
+                    <h1>Hey! This is <span>Peerzada Mursleen</span></h1>
+                    <p>A cybersecurity enthusiast focused on penetration testing, vulnerability assessment, and securing
+                        digital systems. I enjoy building secure applications and analyzing threats to strengthen system
+                        defenses.</p>
+                    <div style="display: flex; gap: 15px; flex-wrap: wrap; margin-top: 20px;">
+                        <a href="#journey" class="cta-button">Explore My Journey</a>
+                        <a href="#" onclick="openResumeModal(event)" class="cta-button"
+                            style="background: transparent; border: 2px solid var(--accent); color: var(--text);">
+                            <i class="fas fa-file-pdf" style="margin-right: 8px; color: var(--accent);"></i> View Resume
+                        </a>
+                    </div>
+                </div>
+                <div class="hero-visual fade-in">
+                    <div class="floating-card">
+                        <div class="card-content">
+                            <div class="profile-avatar">
+                                <img src="https://media.licdn.com/dms/image/v2/D5616AQFN6KrGoweSQg/profile-displaybackgroundimage-shrink_350_1400/profile-displaybackgroundimage-shrink_350_1400/0/1715015037474?e=1775692800&v=beta&t=klueOnBeuzs7MhkaO_zpPN8eAMPvTaKLgPKR38-KqGw"
+                                    alt="Profile Image">
+                            </div>
+                            <h3>Peerzada Mursleen</h3>
+                            <p>Aspiring penetration Tester</p>
+                            <div class="location-chip">
+                                <i class="fas fa-map-marker-alt"></i>
+
+                            </div>
+                            <div
+                                style="margin-top: 20px; padding: 15px; background: rgba(16, 185, 129, 0.1); border-radius: 10px; width: 100%;">
+                                <p style="font-size: 0.9rem; margin-bottom: 5px;"><strong>Coding Since:</strong></p>
+                                <p style="font-size: 1.2rem; font-weight: 600; color: var(--accent);">2023</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="scroll-down">
+            <a href="#education">
+                <i class="fas fa-chevron-down"></i>
+                <span>Scroll Down</span>
+            </a>
+        </div>
+    </section>
+
+    <section id="education" class="education">
+        <div class="container">
+            <div class="section-title fade-in">
+                <h2>Education Status</h2>
+                <p>You can read this to know more about me.</p>
+            </div>
+            <div class="cards-grid">
+                <div class="glass-card fade-in">
+                    <div class="card-icon">
+                        <i class="fas fa-graduation-cap"></i>
+                    </div>
+                    <h3 class="card-title">B.Tech Computer Science </h3>
+                    <p>Currently pursuing a Bachelor of Technology in Computer Science and Engineering (3rd Year) at
+                        Lovely Professional University, with a strong focus on cybersecurity and emerging technologies.
+                    </p>
+                    <div style="margin-top: 20px; display: flex; align-items: center; gap: 10px;">
+                        <div style="width: 10px; height: 10px; background: var(--accent); border-radius: 50%;"></div>
+                        <span>Status: <strong>Aspiring Cyber Expert</strong></span>
+                    </div>
+                </div>
+
+                <div class="glass-card fade-in">
+                    <div class="card-icon">
+                        <i class="fas fa-laptop-code"></i>
+                    </div>
+                    <h3 class="card-title">Self-Taught Developer</h3>
+                    <p>Learning programming through online resources, hands-on projects, and consistent practice.
+                        Balancing academic studies with coding passion.</p>
+                    <div style="margin-top: 20px; display: flex; align-items: center; gap: 10px;">
+                        <div style="width: 10px; height: 10px; background: var(--primary); border-radius: 50%;"></div>
+                        <span>Learning Method: <strong>Online & Self-Study</strong></span>
+                    </div>
+                </div>
+
+                <div class="glass-card fade-in">
+                    <div class="card-icon">
+                        <i class="fas fa-rocket"></i>
+                    </div>
+                    <h3 class="card-title">Future Goals</h3>
+                    <p>I aspire to develop deep technical expertise, achieve financial and professional independence,
+                        and eventually become a technology-driven entrepreneur contributing impactful solutions to
+                        society.</p>
+                    <div style="margin-top: 20px; display: flex; align-items: center; gap: 10px;">
+                        <div style="width: 10px; height: 10px; background: var(--secondary); border-radius: 50%;"></div>
+                        <span>Status: <strong>Work in progress</strong></span>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <section id="journey" class="journey">
+        <div class="container">
+            <div class="section-title fade-in">
+                <h2>My Coding Journey</h2>
+                <p>Started in 2023 and still going strong. Here's how my development journey has progressed.</p>
+            </div>
+
+            <div class="journey-timeline">
+                <div class="timeline-item fade-in">
+                    <div class="timeline-year">2023</div>
+                    <div class="timeline-content">
+                        <h3 style="margin-bottom: 10px; color: white;">The Beginning</h3>
+                        <p>After completing my higher secondary education in the science stream with 77%, I joined
+                            Lovely Professional University to pursue a B.Tech in Computer Science and Engineering.
+                            During the initial phase, I started learning programming fundamentals and web technologies,
+                            which laid the foundation for my interest in the tech field.</p>
+                    </div>
+                </div>
+                <div class="timeline-item fade-in">
+                    <div class="timeline-year">2024</div>
+                    <div class="timeline-content">
+                        <h3 style="margin-bottom: 10px; color: white;">Exploring Languages</h3>
+                        <p>Expanded my knowledge by learning Python, Java, and C++. Explored core programming concepts
+                            like data structures, algorithms, and object-oriented programming.</p>
+                    </div>
+                </div>
+                <div class="timeline-item fade-in">
+                    <div class="timeline-year">2025</div>
+                    <div class="timeline-content">
+                        <h3 style="margin-bottom: 10px; color: white;">Backend</h3>
+                        <p>With growing interest in security, I moved towards cybersecurity and penetration testing,
+                            developing skills in ethical hacking, system hardening, and threat analysis.</p>
+                    </div>
+                </div>
+                <div class="timeline-item fade-in">
+                    <div class="timeline-year">2026</div>
+                    <div class="timeline-content">
+                        <h3 style="margin-bottom: 10px; color: white;">Current Focus</h3>
+                        <p>Currently, I am pursuing my Bachelor of Technology in Computer Science and Engineering, with
+                            my degree expected to be completed in 2027. I am actively focusing on strengthening my
+                            technical skills, gaining practical experience in cybersecurity and penetration testing, and
+                            preparing myself for future professional opportunities.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="skills" class="skills">
+        <div class="container">
+            <div class="section-title fade-in">
+                <h2>Programming Skills</h2>
+                <p>Languages and technologies I've learned since starting my journey in 2023</p>
+            </div>
+
+            <div class="skills-container">
+
+                <div class="skill-category fade-in">
+                    <div class="skill-header">
+                        <div class="skill-icon">
+                            <i class="fas fa-code"></i>
+                        </div>
+                        <div>
+                            <h3 style="color: white; margin-bottom: 5px;">Full-stack</h3>
+                            <p style="color: var(--gray); font-size: 0.9rem;">Broadening my skillset</p>
+                        </div>
+                    </div>
+                    <div class="skill-items">
+                        <div class="skill-item">PHP</div>
+                        <div class="skill-item">React js</div>
+                        <div class="skill-item">Django</div>
+                        <div class="skill-item">Java</div>
+                        <div class="skill-item">Flask</div>
+                        <div class="skill-item">Git</div>
+                    </div>
+                    <p style="margin-top: 20px;">Now, as a full-stack developer, I can build websites from frontend to
+                        backend. I enjoy creating dynamic, user-friendly web applications and constantly improving my
+                        skills with new technologies.</p>
+                </div>
+
+                <div class="skill-category fade-in">
+                    <div class="skill-header">
+                        <div class="skill-icon">
+                            <i class="fab fa-python"></i>
+                        </div>
+                        <div>
+                            <h3 style="color: white; margin-bottom: 5px;">Cybersecurity & Python</h3>
+                            <p style="color: var(--gray); font-size: 0.9rem;">My primary domain & scripting language</p>
+                        </div>
+                    </div>
+                    <p>Python is one of my core technical strengths in the cybersecurity domain. I use it for security
+                        automation, vulnerability scanning, scripting, data analysis, and building tools that help in
+                        penetration testing and threat analysis.</p>
+                    <div
+                        style="margin-top: 20px; padding: 15px; background: rgba(48, 105, 152, 0.1); border-radius: 10px; border-left: 4px solid var(--python-blue);">
+                        <p style="font-size: 0.9rem; color: white;"><strong>Why Python?</strong> Its simplicity,
+                            readability, and vast ecosystem make it perfect for turning ideas into solutions quickly.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="skill-category fade-in">
+                    <div class="skill-header">
+                        <div class="skill-icon">
+                            <i class="fas fa-tools"></i>
+                        </div>
+                        <div>
+                            <h3 style="color: white; margin-bottom: 5px;">Learning Path</h3>
+                            <p style="color: var(--gray); font-size: 0.9rem;">Continuous growth</p>
+                        </div>
+                    </div>
+                    <p>I focus on practical cybersecurity learning through projects, labs, and ethical hacking practice,
+                        which continuously improves my technical problem-solving and security analysis skills.</p>
+                    <div
+                        style="margin-top: 20px; padding: 15px; background: rgba(99, 102, 241, 0.1); border-radius: 10px;">
+                        <p style="font-size: 0.9rem; color: white;"><strong>Next Steps:</strong>While pursuing my
+                            technical goals, I am also interested in sharing my cybersecurity journey, practical
+                            learnings, and growth experiences to support and inspire others in the field.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="projects" class="projects">
+        <div class="container">
+            <div class="section-title fade-in">
+                <h2>Featured Projects</h2>
+                <p>Some of the recent projects I've worked on.</p>
+            </div>
+            <div class="cards-grid">
+                <!-- Project 1 -->
+                <div class="glass-card fade-in">
+                    <div class="card-icon"><i class="fas fa-bed"></i></div>
+                    <h3 class="card-title">Quickk Stayy</h3>
+                    <p>A modern Hotel Booking web application offering seamless search and reservation experiences for
+                        users looking for accommodations.</p>
+                    <div style="margin-top: 20px; display: flex; align-items: center; gap: 10px;">
+                        <div style="width: 10px; height: 10px; background: var(--accent); border-radius: 50%;"></div>
+                        <span>Status: <strong>Completed</strong></span>
+                    </div>
+                    <a href="https://quickk-stayy.vercel.app/" target="_blank"
+                        style="display: inline-block; margin-top: 15px; background: #6366f1; color: white; padding: 8px 20px; border-radius: 6px; text-decoration: none; font-weight: 500; font-size: 0.9rem;">
+                        <i class="fas fa-external-link-alt" style="margin-right: 5px;"></i> View Project
+                    </a>
+                </div>
+                <!-- Project 2 -->
+                <div class="glass-card fade-in">
+                    <div class="card-icon"><i class="fas fa-drafting-compass"></i></div>
+                    <h3 class="card-title">FirstSketch Concepts</h3>
+                    <p>A web platform providing expert architecture, interior design, planning, and construction
+                        services.</p>
+                    <div style="margin-top: 20px; display: flex; align-items: center; gap: 10px;">
+                        <div style="width: 10px; height: 10px; background: var(--accent); border-radius: 50%;"></div>
+                        <span>Status: <strong>Completed</strong></span>
+                    </div>
+                    <a href="https://first-sketch-concepts.vercel.app/" target="_blank"
+                        style="display: inline-block; margin-top: 15px; background: #6366f1; color: white; padding: 8px 20px; border-radius: 6px; text-decoration: none; font-weight: 500; font-size: 0.9rem;">
+                        <i class="fas fa-external-link-alt" style="margin-right: 5px;"></i> View Project
+                    </a>
+                </div>
+
+                <!-- Project 3 -->
+                <div class="glass-card fade-in">
+                    <div class="card-icon"><i class="fas fa-sort-amount-up-alt"></i></div>
+                    <h3 class="card-title">Algorithms Visualizer</h3>
+                    <p>An interactive visualization tool for sorting algorithms (Bubble, Selection, Quick, Insertion)
+                        and pathfinding.</p>
+                    <div style="margin-top: 20px; display: flex; align-items: center; gap: 10px;">
+                        <div style="width: 10px; height: 10px; background: var(--accent); border-radius: 50%;"></div>
+                        <span>Status: <strong>Completed</strong></span>
+                    </div>
+                    <a href="https://tpspace.github.io/Algorithms-Visualizer/" target="_blank"
+                        style="display: inline-block; margin-top: 15px; background: #6366f1; color: white; padding: 8px 20px; border-radius: 6px; text-decoration: none; font-weight: 500; font-size: 0.9rem;">
+                        <i class="fas fa-external-link-alt" style="margin-right: 5px;"></i> View Project
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="certificate" class="certificate">
+        <div class="container">
+            <div class="section-title fade-in">
+                <h2>Certifications</h2>
+                <p>My verified achievements and professional certifications.</p>
+            </div>
+            <div class="cards-grid">
+                <div class="glass-card fade-in">
+                    <div class="card-icon"><i class="fas fa-award"></i></div>
+                    <h3 class="card-title">Computational Theory: Language Principle & Finite Automata Theory</h3>
+                    <p>Udemy Certification covering ChatGPT and other Generative AI applications.</p>
+                    <div style="margin-top: 20px; display: flex; align-items: center; gap: 10px;">
+                        <div style="width: 10px; height: 10px; background: var(--accent); border-radius: 50%;"></div>
+                        <span>Date: <strong>Aug 2025</strong></span>
+                    </div>
+                    <a href="https://infyspringboard.onwingspan.com/public-assets/infosysheadstart/cert/lex_auth_0135015511562403847605/1-686891ad-25e4-4eff-b99a-625d2807bb06.pdf"
+                        target="_blank"
+                        style="display: inline-block; margin-top: 15px; background: #6366f1; color: white; padding: 8px 20px; border-radius: 6px; text-decoration: none; font-weight: 500; font-size: 0.9rem;">
+                        <i class="fas fa-external-link-alt" style="margin-right: 5px;"></i> View Proof
+                    </a>
+                </div>
+
+                <div class="glass-card fade-in">
+                    <div class="card-icon"><i class="fas fa-robot"></i></div>
+                    <h3 class="card-title">Gen AI Apps with No-Code</h3>
+                    <p>Udemy Certification on building AI solutions using No-Code tools.</p>
+                    <div style="margin-top: 20px; display: flex; align-items: center; gap: 10px;">
+                        <div style="width: 10px; height: 10px; background: var(--accent); border-radius: 50%;"></div>
+                        <span>Date: <strong>Aug 2025</strong></span>
+                    </div>
+                    <a href="https://ude.my/UC-c9a45731-aa8f-4b79-92e2-4d28b80e7b78" target="_blank"
+                        style="display: inline-block; margin-top: 15px; background: #6366f1; color: white; padding: 8px 20px; border-radius: 6px; text-decoration: none; font-weight: 500; font-size: 0.9rem;">
+                        <i class="fas fa-external-link-alt" style="margin-right: 5px;"></i> View Proof
+                    </a>
+                </div>
+
+                <div class="glass-card fade-in">
+                    <div class="card-icon"><i class="fas fa-comment-dots"></i></div>
+                    <h3 class="card-title">ChatGPT Made Easy</h3>
+                    <p>Udemy Certification covering AI Essentials for Beginners.</p>
+                    <div style="margin-top: 20px; display: flex; align-items: center; gap: 10px;">
+                        <div style="width: 10px; height: 10px; background: var(--accent); border-radius: 50%;"></div>
+                        <span>Date: <strong>Aug 2025</strong></span>
+                    </div>
+                    <a href="https://ude.my/UC-27d08353-e00c-41df-907c-2742c2d7de14" target="_blank"
+                        style="display: inline-block; margin-top: 15px; background: #6366f1; color: white; padding: 8px 20px; border-radius: 6px; text-decoration: none; font-weight: 500; font-size: 0.9rem;">
+                        <i class="fas fa-external-link-alt" style="margin-right: 5px;"></i> View Proof
+                    </a>
+                </div>
+
+                <div class="glass-card fade-in">
+                    <div class="card-icon"><i class="fas fa-sitemap"></i></div>
+                    <h3 class="card-title">Data Structures and Algorithm</h3>
+                    <p>Lovely Professional University & iamneo platform course completion.</p>
+                    <div style="margin-top: 20px; display: flex; align-items: center; gap: 10px;">
+                        <div style="width: 10px; height: 10px; background: var(--accent); border-radius: 50%;"></div>
+                        <span>Date: <strong>Dec 2024</strong></span>
+                    </div>
+                    <a href="public/dsa-iamneo.png" target="_blank"
+                        style="display: inline-block; margin-top: 15px; background: #6366f1; color: white; padding: 8px 20px; border-radius: 6px; text-decoration: none; font-weight: 500; font-size: 0.9rem;">
+                        <i class="fas fa-external-link-alt" style="margin-right: 5px;"></i> View Proof
+                    </a>
+                </div>
+
+                <div class="glass-card fade-in">
+                    <div class="card-icon"><i class="fas fa-desktop"></i></div>
+                    <h3 class="card-title">Responsive Web Design</h3>
+                    <p>freeCodeCamp Developer Certification representing ~300 hours of work.</p>
+                    <div style="margin-top: 20px; display: flex; align-items: center; gap: 10px;">
+                        <div style="width: 10px; height: 10px; background: var(--accent); border-radius: 50%;"></div>
+                        <span>Date: <strong>Dec 2023</strong></span>
+                    </div>
+                    <a href="https://freecodecamp.org/certification/fccba4b2128-edf1-4807-b8c5-c7a142922d2f/responsive-web-design"
+                        target="_blank"
+                        style="display: inline-block; margin-top: 15px; background: #6366f1; color: white; padding: 8px 20px; border-radius: 6px; text-decoration: none; font-weight: 500; font-size: 0.9rem;">
+                        <i class="fas fa-external-link-alt" style="margin-right: 5px;"></i> View Proof
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div>
+                    <h2
+                        style="font-size: 1.8rem; margin-bottom: 10px; background: var(--gradient-1); -webkit-background-clip: text; background-clip: text; color: transparent;">
+                        <a href="#" style="text-decoration: none; color: inherit;">Peerzada Mursleen</a>
+                    </h2>
+                    <p style="color: var(--gray);">An Aspiring CyberExpert From Kashmir</p>
+                </div>
+                <div class="social-links">
+                    <a href="https://github.com/MursleenShah" target="_blank" class="social-link"><i
+                            class="fab fa-github"></i></a>
+                    <a href="https://www.instagram.com/mursi_syed_360?igsh=MW5tbDlqeWw3bzNybg==" target="_blank"
+                        class="social-link"><i class="fab fa-instagram"></i></a>
+                    <a href="https://www.facebook.com/share/1Dyu5TDPxN/?mibextid=wwXIfr" target="_blank"
+                        class="social-link"><i class="fab fa-facebook"></i></a>
+                    <a href="https://www.linkedin.com/in/peerzada-mursleen-shah-95530429a?utm_source=share_via&utm_content=profile&utm_medium=member_ios"
+                        target="_blank" class="social-link"><i class="fab fa-linkedin-in"></i></a>
+                </div>
+            </div>
+            <div class="copyright">
+                <p>&copy;
+                    <script>document.write(new Date().getFullYear())</script> <b>Peerzada Mursleen</b>, All rights
+                    reserved.
+                </p>
+            </div>
+        </div>
+    </footer>
+
+    <button class="scroll-to-top" id="scrollToTop" aria-label="Scroll to top">
+        <i class="fas fa-chevron-up"></i>
+    </button>
+
+    <!-- Resume Modal -->
+    <div id="resumeModalOverlay" onclick="closeResumeModal()"></div>
+    <div id="resumeModal">
+        <div class="resume-modal-header">
+            <h3>My Resume</h3>
+            <button class="close-resume-btn" aria-label="Close" onclick="closeResumeModal()"><i
+                    class="fas fa-times"></i></button>
+        </div>
+        <div class="resume-modal-body">
+            <iframe src="Peerzada_Mursleen_CV%20(1).pdf#toolbar=0" type="application/pdf"></iframe>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
